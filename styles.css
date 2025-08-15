@@ -1,0 +1,178 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f0f2f5;
+}
+
+nav {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    display: none;
+    padding: 20px;
+}
+
+section.active {
+    display: block;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+#add-item-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#add-item-form input,
+#add-item-form select,
+#add-item-form button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#add-item-form button {
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#add-item-form button:hover {
+    background: #218838;
+}
+
+.inventory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: linear-gradient(135deg, #ffffff, #e0f7fa);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s, opacity 0.3s;
+    opacity: 0;
+}
+
+.card.show {
+    opacity: 1;
+}
+
+.card.low-stock {
+    border: 2px solid #ffc107;
+    background: linear-gradient(135deg, #fff, #fff3cd);
+}
+
+.card.expired {
+    border: 3px solid #dc3545;
+    background: linear-gradient(135deg, #fff, #f8d7da);
+}
+
+.card .actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.card button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-edit {
+    background: #ffc107;
+    color: black;
+}
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+}
+
+#shopping-list {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#shopping-list ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+#about {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#inventory-controls {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+#inventory-controls input,
+#inventory-controls button {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#inventory-controls button {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+#inventory-controls button:hover {
+    background: #0056b3;
+}
+
+.expired-input {
+    background: #ffcccc;
+}
